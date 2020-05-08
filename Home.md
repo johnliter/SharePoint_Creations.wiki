@@ -6,8 +6,9 @@
 ## [Solo Learn](https://www.sololearn.com/)
 ## [CSS Buttons](https://www.bestcssbuttongenerator.com/)
 ## [Mark Rackley](http://www.markrackley.net/2018/04/08/the-return-of-hillbillytabs-part-4/)
+## [Font Awesome](https://fontawesome.com/)
 
-### My Certificate:
+### My Certificates:
 ### HTML Fundamentals (Solo Learn)
 ### CSS Fundamentals (Solo Learn)
 
