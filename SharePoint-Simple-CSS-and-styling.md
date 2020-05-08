@@ -9,5 +9,5 @@
 
 ### My Certificate:
 ### HTML Fundamentals (Solo Learn)
-### CSS Fundamentals (Solo Leanr)
+### CSS Fundamentals (Solo Learn)
 
