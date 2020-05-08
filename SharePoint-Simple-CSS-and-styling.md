@@ -8,6 +8,6 @@
 ## [Mark Rackley](http://www.markrackley.net/2018/04/08/the-return-of-hillbillytabs-part-4/)
 
 ### My Certificate:
-### HTML Fundamentals
-### CSS Fundamentals
+### HTML Fundamentals (Solo Learn)
+### CSS Fundamentals (Solo Leanr)
 
